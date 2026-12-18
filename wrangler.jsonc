@@ -1,5 +1,5 @@
 {
-  "name": "sanyuj-rathod-portfolio",
+  "name": "portfolio-website",
   "main": "worker/contact.mjs",
   "compatibility_date": "2026-12-18",
   "workers_dev": true,
