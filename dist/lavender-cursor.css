@@ -1,0 +1,44 @@
+#lavender-cursor {
+  position: fixed;
+  inset: 0 auto auto 0;
+  width: 25px;
+  height: 30px;
+  pointer-events: none;
+  z-index: 2147483647;
+}
+
+#lavender-cursor svg {
+  display: block;
+  overflow: visible;
+  transform-origin: 3px 3px;
+  transform: scale(var(--cursor-scale, 1));
+  transition: transform 140ms ease-out;
+}
+
+#lavender-cursor svg {
+  filter: drop-shadow(0 0 2px #fff8) drop-shadow(0 1px 2px #000b);
+}
+
+#lavender-cursor #cursor-chrome stop:nth-child(2),
+#lavender-cursor #cursor-chrome stop:nth-child(4){
+  animation:cursor-chrome-shine 1.8s ease-in-out infinite alternate;
+}
+#lavender-cursor #cursor-chrome stop:nth-child(4){animation-direction:alternate-reverse}
+@keyframes cursor-chrome-shine{from{stop-color:#989ba8}to{stop-color:#fff}}
+
+#lavender-cursor.is-interactive{--cursor-scale:1.13}
+#lavender-cursor.is-pressed{--cursor-scale:.94}
+
+@media (hover: hover) and (pointer: fine) {
+  html.lavender-cursor-active,
+  html.lavender-cursor-active * {
+    cursor: none !important;
+  }
+}
+@media not all and (hover: hover) and (pointer: fine) {
+  #lavender-cursor { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #lavender-cursor svg { transition: none; transform: none; }
+  #lavender-cursor #cursor-chrome stop{animation:none}
+}

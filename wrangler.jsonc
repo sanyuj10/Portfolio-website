@@ -1,0 +1,11 @@
+{
+  "name": "sanyuj-rathod-portfolio",
+  "main": "worker/contact.mjs",
+  "compatibility_date": "2026-12-18",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  }
+}

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<style>
+html.welcome-loading{background:#000}
+html.welcome-loading body>:not(#welcome-intro){visibility:hidden}
+html.welcome-loading #welcome-intro{position:fixed;inset:0;z-index:20;background:#000}
+</style>
+<script>
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.documentElement.classList.add('welcome-loading');
+  setTimeout(() => document.documentElement.classList.remove('welcome-loading'), 8000);
+}
+</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explore the analytics portfolio of Sanyuj Rathod, with projects in Python, SQL and Power BI."><title>Sanyuj Rathod | Data Analyst Portfolio</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="motion.css"><script src="app.js" defer></script><script src="motion.js" defer></script><link rel="stylesheet" href="hero-wordmark.css"><script src="hero-wordmark.js" defer></script><link rel="stylesheet" href="lavender-cursor.css"><script src="lavender-cursor.js" defer></script></head>
+<body><div id="welcome-intro"></div><header><a class="brand" href="#home"><span class="header-metallic-surface" aria-hidden="true"></span>Sanyuj Rathod</a><button class="menu" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Credentials</a><a href="#contact">Contact</a></nav></header>
+<main><section id="home" class="hero">
+<div id="hero-glyphs" aria-hidden="true"></div>
+<div class="hero-copy"><div class="eyebrow">Data Analyst · nagpur, India</div><h1>Every dataset<br>has a <em>story...</em></h1><p>Decoding data. Discovering connections. Defining possibilities...</p><div class="actions"><a class="pill primary" href="Sanyuj_Rathod_Resume.pdf" download>Download Resume</a><a class="pill" href="Sanyuj_Rathod_Resume.pdf" target="_blank" rel="noopener">View Resume</a></div></div>
+<div class="hero-meta"><a href="#about">Scroll to explore ↓</a><span><i></i> Open to opportunities</span></div><div class="wordmark" aria-hidden="true">SANYUJ RATHOD</div>
+</section>
+<canvas class="dissolve hero-edge" aria-hidden="true"></canvas>
+<div class="dark chapter">
+<section id="about" class="section"><div class="about-layout"><div class="about-copy"><div class="eyebrow">About me</div><h2>From raw data to<br><em>meaningful decisions.</em></h2><p class="intro">I’m a data analyst and Computer Science and Engineering graduate. I use Python, SQL, and Excel to clean and analyze messy data, then build Power BI dashboards that help teams track key metrics, spot changes early, and spend less time pulling reports.</p></div>
+<figure class="about-portrait">
+  <img src="sanyuj-rathod-portrait.jpg" alt="Portrait of Sanyuj Rathod" width="1431" height="2047" loading="lazy" decoding="async">
+</figure>
+</div><div class="disciplines">
+<article><h3>Data analysis</h3><p>Clean and explore datasets to identify trends and patterns.</p></article><article><h3>Data visualization</h3><p>Build interactive Power BI dashboards and communicate findings through clear visuals.</p></article><article><h3>Programming</h3><p>Use Python, Pandas, NumPy, and SQL to transform and analyze data.</p></article><article><h3>Business insights</h3><p>Present analytical findings in reports that support decisions.</p></article></div></section>
+<section id="skills" class="section" aria-labelledby="skills-title">
+<div class="skills-heading"><h2 id="skills-title">Skills</h2><div id="skills-playback-slot"></div></div><p class="skills-support">Tools and technologies I use to turn data into meaningful insights.</p>
+<div id="skills-pills"></div>
+</section>
+<section id="experience" class="section"><canvas class="cloud" aria-hidden="true"></canvas><div class="eyebrow">Experience</div><h2>Learning. Building.<br><em>Analyzing.</em></h2><div class="rows">
+<article><div class="eyebrow">2026 · Remote</div><div><h3>Data Annotator</h3><p class="organization">Shift</p><ul><li>Annotated and segmented video clips according to project guidelines.</li><li>Reviewed labels and clip boundaries for accuracy and consistency.</li></ul></div></article>
+<article><div class="eyebrow">2026 · Remote</div><div><h3>Data Analytics Intern</h3><p class="organization">Slashmark IT Solutions</p><ul><li>Cleaned and analyzed datasets using Python, Pandas, SQL, and Microsoft Excel.</li><li>Explored data to identify trends and built interactive Power BI dashboards for reporting.</li></ul></div></article>
+<article><div class="eyebrow">2025 · Remote</div><div><h3>Python Programming Intern</h3><p class="organization">InternPe</p><ul><li>Developed modular Python programs and mini-projects for automation and computational tasks.</li><li>Practiced debugging and breaking down problems into smaller steps.</li></ul></div></article></div></section>
+</div>
+<canvas class="dissolve reverse-edge" aria-hidden="true"></canvas>
+<section id="projects" class="work" aria-label="Selected work"></section>
+<canvas class="dissolve projects-exit" aria-hidden="true"></canvas>
+<section class="section credentials dark" id="education" aria-labelledby="credentials-title">
+  <h2 id="credentials-title">Education &amp; Certifications</h2>
+  <div class="credentials-grid">
+    <article class="credentials-card" aria-labelledby="education-title">
+      <h3 id="education-title">Education</h3>
+      <ul>
+        <li><h4>B.Tech — Computer Science and Engineering</h4><p>GH Raisoni University, Amravati · Graduated 2026 · CGPA 8.0/10</p></li>
+        <li><h4>Higher Secondary — Science</h4><p>Bhartiya Krishi Vidyalaya · 2020</p></li>
+        <li><h4>Secondary School</h4><p>St. Vincent Pallotti School · 2018</p></li>
+      </ul>
+    </article>
+    <article class="credentials-card" aria-labelledby="certifications-title">
+      <h3 id="certifications-title">Certifications</h3>
+      <ul>
+        <li><div><h4>Google Analytics Certification</h4><p>Google · 2026</p></div><a class="pill certificate-link" href="https://skillshop.credential.net/abf426a0-5522-4e7a-9bec-02bd28be42cb#acc.JVdzKBuE" aria-label="View Google Analytics Certification" target="_blank" rel="noopener">View <span aria-hidden="true">↗</span></a></li>
+        <li><div><h4>IBM Data Analysis with Python</h4><p>IBM Cognitive Class</p></div><a class="pill certificate-link" href="https://courses.cognitiveclass.ai/certificates/ee7727e88d0d44c8aab0565c0e738390" aria-label="View IBM Data Analysis with Python" target="_blank" rel="noopener">View <span aria-hidden="true">↗</span></a></li>
+        <li><div><h4>Google Gemini Certification for Students</h4><p>Google</p></div><a class="pill certificate-link" href="https://edu.exceedlms.com/student/award/mrzdhvH2U47WHAZSb5USJyVq" aria-label="View Google Gemini Certification for Students" target="_blank" rel="noopener">View <span aria-hidden="true">↗</span></a></li>
+        <li><div><h4>Power BI Workshop</h4><p>Office Masters, United Latino Students Association</p></div><a class="pill certificate-link" href="https://certx.in/certificate/36a28147-6eed-47a5-8342-e5f926ebba61361904" aria-label="View Power BI Workshop" target="_blank" rel="noopener">View <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </article>
+  </div>
+</section>
+<canvas class="dissolve reverse-edge credentials-exit" aria-hidden="true"></canvas>
+<section class="statement"><h2>Made with data.<br><em>Driven by curiosity.</em><br>Built for impact.</h2><a class="pill primary" href="#contact">Let’s connect</a></section>
+<canvas class="dissolve contact-edge" aria-hidden="true"></canvas>
+<section id="contact" class="section contact dark"><div><div class="eyebrow">Get in touch</div><h2>Your next question.<br><em>My next analysis.</em></h2><p>Have an opportunity, project, or idea? I’d like to hear from you.</p><address><a href="mailto:sanyujrathod1764@gmail.com">sanyujrathod1764@gmail.com</a><a href="tel:+917219324202">+91 72193 24202</a><span>Nagpur, India</span></address><div class="actions"><a class="pill primary" href="Sanyuj_Rathod_Resume.pdf" download>Download Resume</a><a class="pill" href="https://github.com/sanyuj10" target="_blank" rel="noopener">GitHub</a>
+<a class="pill contact-icon" href="https://www.linkedin.com/in/sanyuj-rathod/" target="_blank" rel="noopener" aria-label="View my LinkedIn profile" title="LinkedIn">
+  <img src="/contact-linkedin.svg" alt="" width="21" height="21">
+</a>
+<a class="pill contact-icon" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sanyujrathod1764%40gmail.com" target="_blank" rel="noopener" aria-label="Email me in Gmail" title="Gmail">
+  <img src="/contact-gmail.svg" alt="" width="22" height="22">
+</a>
+<a class="pill contact-icon" href="https://wa.me/917219324202" target="_blank" rel="noopener" aria-label="Message me on WhatsApp" title="WhatsApp">
+  <img src="/contact-whatsapp.svg" alt="" width="30" height="30">
+</a></div></div>
+<form id="contact-form" action="/api/contact" method="post"><div hidden><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div><label>Name<input name="name" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label><label>Subject<input name="subject" required></label><label>Message<textarea name="message" required rows="4"></textarea></label><button class="pill primary" type="submit">Send message</button><p class="feedback" role="status"></p></form></section>
+<canvas class="dissolve reverse-edge footer-edge" aria-hidden="true"></canvas>
+</main><div id="portfolio-footer"><footer><div><strong>Sanyuj Rathod</strong><span>Data Analyst · Turning Data Into Insights</span></div><div><a href="https://github.com/sanyuj10" target="_blank" rel="noopener">GitHub</a><a href="mailto:sanyujrathod1764@gmail.com">Email</a><a href="#home">Back to top ↑</a></div><small>© 2026 Sanyuj Rathod. All rights reserved.</small><div class="footer-mark" aria-hidden="true">SANYUJ</div></footer></div><div id="lavender-cursor" aria-hidden="true" hidden><svg width="25" height="30" viewBox="0 0 25 30" fill="none">
+<defs><linearGradient id="cursor-chrome" x1="0" y1="0" x2=".65" y2="1" spreadMethod="reflect">
+<stop offset="0" stop-color="#55565d"/><stop offset=".32" stop-color="#f9f9ff"/><stop offset=".51" stop-color="#91939f"/><stop offset=".68" stop-color="#e2e4ee"/><stop offset="1" stop-color="#797a83"/>
+</linearGradient></defs>
+<path d="M3 3L22 20H12L3 28Z" stroke="#080808" stroke-width="4" stroke-linejoin="round"/>
+<path d="M3 3L22 20H12L3 28Z" stroke="url(#cursor-chrome)" stroke-width="2.5" stroke-linejoin="round"/>
+</svg></div></body></html>
