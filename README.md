@@ -4,7 +4,7 @@ This export includes the portfolio source, dashboard screenshots, résumé, and 
 
 ## Deploy from GitHub
 
-1. Extract this ZIP and upload its contents to the root of your GitHub repository, including `dist` and `wrangler.jsonc`.
+1. Extract this zip and upload its contents to the root of your GitHub repository, including `dist` and `wrangler.jsonc`.
 2. In Cloudflare **Workers & Pages**, create a Worker by connecting the repository.
 3. Use Node.js 24, `npm run build` as the build command, and `npx --yes wrangler@4 deploy` as the deploy command. Match the Worker name to the `name` field in `wrangler.jsonc`.
 
