@@ -45,9 +45,20 @@ const work = [
       ["solar-alerts", "Underperformance alerts"],
     ],
   },
+  {
+    title: "Spotify Subscription Analytics",
+    description: "Built a dashboard and what-if simulator for synthetic Spotify Premium data in India. June 2025 collections reached ₹196,904, up 6.8% from May, while paying subscriptions grew 7.0% to 1,307.",
+    tags: ["Python", "DuckDB", "SQL", "Streamlit", "Plotly", "Gemini"],
+    href: "https://github.com/sanyuj10/Spotify-Subscription-Analysis",
+    live: "https://spotify-subscription-analysis.streamlit.app/",
+    screenshots: [
+      ["spotify-overview.jpg", "Performance overview"],
+      ["spotify-what-if.jpg", "What-if simulator"],
+    ],
+  },
 ];
 
-const screenshotUrl = (file: string) => `/projects/${file}.webp`;
+const screenshotUrl = (file: string) => `/projects/${file.includes(".") ? file : file + ".webp"}`;
 
 function ProjectsCarousel() {
   const track = useRef<HTMLDivElement>(null);
